@@ -1,4 +1,4 @@
-import { Check, Copy, Github, Share2, ShieldIcon } from "lucide-react";
+import { Check, Copy, ExternalLink, Share2, ShieldIcon } from "lucide-react";
 import { useEffect, useState } from "react";
 import Markdown from "react-markdown";
 import { useNavigate } from "react-router";
@@ -189,9 +189,9 @@ export default function PackageRoute({ loaderData }: Route.ComponentProps) {
                       href={pkg.repositoryHome}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="View on GitHub"
+                      aria-label="Open package homepage"
                     >
-                      <Github className="h-4 w-4" />
+                      <ExternalLink className="h-4 w-4" />
                     </a>
                   </Button>
                 )}
